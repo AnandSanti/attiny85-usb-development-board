@@ -1,0 +1,34 @@
+# KiCad backups and autosaves
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*~
+
+# KiCad caches
+fp-info-cache
+sym-lib-table-bak
+*.kicad_prl
+
+# KiCad lock files
+*.lck
+
+# ERC/DRC reports (regenerate as needed)
+*.rpt
+
+# Netlist (regenerate from schematic)
+*.net
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+
+# Firmware build artifacts
+firmware/build/
+*.o
+*.elf
+*.hex
+*.lst
+*.map
